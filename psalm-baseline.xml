@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files psalm-version="dev-master@5c1c31c62baecc1759b1991a0b17793e88ee3951">
+  <file src="src/test.php">
+    <UndefinedClass>
+      <code><![CDATA[ClassThatDoesNotExist]]></code>
+    </UndefinedClass>
+  </file>
+</files>
